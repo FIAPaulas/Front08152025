@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    /* overflow: hidden; */
+}
+
+nav > .nav{
+    position: absolute;
+    height: 100vh;
+    width: fit-content;
+}
+
+.navbar{
+    padding: 20px;
+}
+
+.card-group{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    padding: 0 75px;
+    justify-content: space-between;
+}
+
+.card{
+    border-radius: 20px;
+}
+
+main{
+    padding: 20px 0;
+    padding-left: 100px;
+}
